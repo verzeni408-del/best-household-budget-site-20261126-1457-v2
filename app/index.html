@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porchlight Ledger — A Household Budget That Balances to the Dollar</title>
+<meta name="description" content="Porchlight Ledger: the Okafor family's household budget planner, expense tracker, savings goals and bills — $5,350 a month, balanced to the dollar.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="lamp" aria-hidden="true">◐</div>
+    <div>
+      <h1>Porchlight Ledger</h1>
+      <p class="tagline">A Household Budget That Balances to the Dollar</p>
+    </div>
+  </div>
+  <p class="household">The Okafor Family · 2 adults + 3 kids (9, 6, 3) · Take-home $5,350 / month · $2,675 per paycheck</p>
+  <nav aria-label="Main">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/planner" data-nav="planner">Monthly Planner</a>
+    <a href="#/expenses" data-nav="expenses">Expense Tracker</a>
+    <a href="#/goals" data-nav="goals">Savings Goals</a>
+    <a href="#/bills" data-nav="bills">Bills &amp; Reminders</a>
+    <a href="#/guide" data-nav="guide">Money Guide</a>
+  </nav>
+</header>
+<main id="view" aria-live="polite"></main>
+<noscript><p style="max-width:1080px;margin:0 auto;padding:20px">Porchlight Ledger needs JavaScript turned on — the budget math, charts and tracker all run in your browser, with no network.</p></noscript>
+<footer>
+  <p>Porchlight Ledger · Built for the Okafor household · Every figure on this site is the family's real November 2026 budget — it adds up to $5,350, to the dollar.</p>
+  <p class="fine">Runs entirely offline from its own files. Your edits are saved only in this browser (localStorage).</p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="tracker.js"></script>
+<script src="planner.js"></script>
+<script src="goals.js"></script>
+<script src="bills.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
